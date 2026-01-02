@@ -338,7 +338,7 @@ const HomePage = () => {
                 Últimos Registos
               </h2>
             </div>
-            <Button asChild variant="outline" className="border-[hsl(340,65%,47%)] text-[hsl(340,65%,47%)]">
+            <Button asChild variant="outline" className="border-[#CC99CC] text-[#CC99CC]">
               <Link to="/diario">
                 Ver Todos
                 <ArrowRight className="ml-2 w-4 h-4" />
