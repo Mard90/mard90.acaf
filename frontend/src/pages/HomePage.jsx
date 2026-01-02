@@ -20,46 +20,12 @@ const HomePage = () => {
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section - Imagem Principal */}
+      {/* Hero Section - Banner Principal (sem texto) */}
       <section 
         className="hero-section"
         style={{ backgroundImage: `url(${heroImages.main})` }}
       >
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-2xl">
-            <h4 className="text-[#99CC99] font-medium mb-2 animate-fade-in">
-              Bem-vindo à
-            </h4>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 animate-fade-in stagger-1">
-              {siteConfig.fullName}
-            </h1>
-            <p className="text-lg text-white/90 mb-8 leading-relaxed animate-fade-in stagger-2">
-              Preservamos e divulgamos a rica cultura da nossa região desde 2012
-            </p>
-            <div className="flex flex-wrap gap-4 animate-fade-in stagger-3">
-              <Button 
-                asChild
-                size="lg"
-                className="bg-[#99CC99] hover:bg-[#88BB88] text-[hsl(25,40%,15%)] font-semibold"
-              >
-                <Link to="/atividades">
-                  Descobrir Atividades
-                  <ArrowRight className="ml-2 w-5 h-5" />
-                </Link>
-              </Button>
-              <Button 
-                asChild
-                size="lg"
-                variant="outline"
-                className="border-white text-white hover:bg-white/10"
-              >
-                <Link to="/contacto">
-                  Contactar
-                </Link>
-              </Button>
-            </div>
-          </div>
-        </div>
+        {/* Banner limpo sem overlay de texto */}
       </section>
 
       {/* Sobre Nós Section */}
