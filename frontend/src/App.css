@@ -1,34 +1,179 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* ACAF Custom Styles */
+
+.hero-section {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(102, 36, 50, 0.85) 0%,
+    rgba(102, 36, 50, 0.7) 50%,
+    rgba(178, 134, 67, 0.6) 100%
+  );
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.section-title {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
 }
 
-.App-link {
-    color: #61dafb;
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, hsl(348, 70%, 30%), hsl(38, 70%, 50%));
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.section-title-center::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Activity Card */
+.activity-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.activity-card .activity-image {
+  transition: transform 0.5s ease;
+}
+
+.activity-card:hover .activity-image {
+  transform: scale(1.05);
+}
+
+/* Navigation */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: hsl(38, 70%, 50%);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Event Card Date Badge */
+.event-date-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: hsl(348, 70%, 30%);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-align: center;
+  z-index: 10;
+}
+
+.event-date-badge .day {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.event-date-badge .month {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Blog Card */
+.blog-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.blog-card-image {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Board Member Card */
+.board-member-card {
+  text-align: center;
+  padding: 24px;
+}
+
+.board-member-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid hsl(38, 70%, 50%);
+  margin-bottom: 16px;
+}
+
+/* Footer */
+.footer-link:hover {
+  color: hsl(38, 70%, 50%);
+}
+
+/* Museum Item Modal */
+.museum-modal-content {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.gallery-item {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 60vh;
+    background-attachment: scroll;
+  }
 }
