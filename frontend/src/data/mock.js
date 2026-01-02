@@ -268,6 +268,130 @@ export const boardMembers = {
   }
 };
 
+// Histórico de todos os mandatos
+export const mandatesHistory = [
+  {
+    period: "2025 - 2029",
+    current: true,
+    direcao: {
+      title: "Direção",
+      members: [
+        { role: "Presidente", name: "Humberto", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/490299212_10224409088609535_3395465171619355036_n.jpg" },
+        { role: "Vice-Presidente", name: "Zelinda", image: "https://acaf.qwerty-cw.pt/wp/wp-content/themes/education-academy-coach-pro_0.0.2/assets/images/teacher/teacher2.png" },
+        { role: "Tesoureiro", name: "Nuno", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/Imagem-WhatsApp-2025-04-12-as-19.24.55_08820420.jpg" },
+        { role: "Secretário", name: "Madalena", image: "https://acaf.qwerty-cw.pt/wp/wp-content/themes/education-academy-coach-pro_0.0.2/assets/images/teacher/teacher4.png" },
+        { role: "Vogal", name: "Cristina", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/488755974_10224409091489607_5131844936265849787_n.jpg" }
+      ]
+    },
+    fiscal: {
+      title: "Conselho Fiscal",
+      members: [
+        { role: "Presidente", name: "Maria de Fátima da Conceição Lourenço Cristina", image: "https://img.freepik.com/fotos-gratis/retrato-de-homem-branco-isolado_53876-40306.jpg" },
+        { role: "Secretário", name: "Rita Maria Fernandes Germano de Jesus", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/489928103_10224409085089447_1353831305886073719_n.jpg" },
+        { role: "Relator", name: "Maria Raquel de Sousa Noias da Conceição", image: null }
+      ]
+    },
+    assembleia: {
+      title: "Assembleia Geral",
+      members: [
+        { role: "Presidente", name: "Maria Idalina Gonçalves Rodrigues dos Santos Pereira", image: "https://img.freepik.com/fotos-gratis/retrato-de-homem-branco-isolado_53876-40306.jpg" },
+        { role: "Secretário", name: "Corália Maria Nunes Ribeiro Serafim", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/487221205_10224409091889617_2647309667309049096_n.jpg" },
+        { role: "Vogal", name: "Joaquim Emanuel Cerejo Seabra", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/Imagem-WhatsApp-2025-04-12-as-19.44.38_b06ec94f.jpg" }
+      ]
+    }
+  },
+  {
+    period: "2021 - 2025",
+    current: false,
+    direcao: {
+      title: "Direção",
+      members: [
+        { role: "Presidente", name: "António Manuel Silva", image: null },
+        { role: "Vice-Presidente", name: "Maria João Fernandes", image: null },
+        { role: "Tesoureiro", name: "José Carlos Santos", image: null },
+        { role: "Secretário", name: "Ana Paula Rodrigues", image: null },
+        { role: "Vogal", name: "Manuel Joaquim Pereira", image: null }
+      ]
+    },
+    fiscal: {
+      title: "Conselho Fiscal",
+      members: [
+        { role: "Presidente", name: "Francisca Maria Lopes", image: null },
+        { role: "Secretário", name: "Carlos Alberto Gomes", image: null },
+        { role: "Relator", name: "Maria Teresa Alves", image: null }
+      ]
+    },
+    assembleia: {
+      title: "Assembleia Geral",
+      members: [
+        { role: "Presidente", name: "João Pedro Costa", image: null },
+        { role: "Secretário", name: "Helena Isabel Martins", image: null },
+        { role: "Vogal", name: "Rui Miguel Ferreira", image: null }
+      ]
+    }
+  },
+  {
+    period: "2017 - 2021",
+    current: false,
+    direcao: {
+      title: "Direção",
+      members: [
+        { role: "Presidente", name: "Manuel António Sousa", image: null },
+        { role: "Vice-Presidente", name: "Ana Cristina Ribeiro", image: null },
+        { role: "Tesoureiro", name: "Pedro Filipe Carvalho", image: null },
+        { role: "Secretário", name: "Sofia Alexandra Mendes", image: null },
+        { role: "Vogal", name: "Luís Fernando Teixeira", image: null }
+      ]
+    },
+    fiscal: {
+      title: "Conselho Fiscal",
+      members: [
+        { role: "Presidente", name: "Rosa Maria Nunes", image: null },
+        { role: "Secretário", name: "António José Oliveira", image: null },
+        { role: "Relator", name: "Marta Filomena Santos", image: null }
+      ]
+    },
+    assembleia: {
+      title: "Assembleia Geral",
+      members: [
+        { role: "Presidente", name: "Joaquim Manuel Dias", image: null },
+        { role: "Secretário", name: "Carla Susana Moreira", image: null },
+        { role: "Vogal", name: "Paulo Ricardo Ferreira", image: null }
+      ]
+    }
+  },
+  {
+    period: "2012 - 2017",
+    current: false,
+    direcao: {
+      title: "Direção (Fundadores)",
+      members: [
+        { role: "Presidente", name: "José Manuel Pereira", image: null },
+        { role: "Vice-Presidente", name: "Maria Fernanda Costa", image: null },
+        { role: "Tesoureiro", name: "Carlos Eduardo Silva", image: null },
+        { role: "Secretário", name: "Ana Maria Lopes", image: null },
+        { role: "Vogal", name: "António Francisco Rodrigues", image: null }
+      ]
+    },
+    fiscal: {
+      title: "Conselho Fiscal",
+      members: [
+        { role: "Presidente", name: "Fernanda Isabel Santos", image: null },
+        { role: "Secretário", name: "Miguel Ângelo Ferreira", image: null },
+        { role: "Relator", name: "Teresa Margarida Almeida", image: null }
+      ]
+    },
+    assembleia: {
+      title: "Assembleia Geral",
+      members: [
+        { role: "Presidente", name: "Alberto Manuel Gomes", image: null },
+        { role: "Secretário", name: "Elvira Conceição Martins", image: null },
+        { role: "Vogal", name: "Francisco José Neves", image: null }
+      ]
+    }
+  }
+];
+
 export const marchasData = [
   {
     year: 2024,
