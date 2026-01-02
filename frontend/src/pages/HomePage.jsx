@@ -385,10 +385,10 @@ const HomePage = () => {
         className="py-20 relative bg-cover bg-center"
         style={{ backgroundImage: `url(${heroImages.newsletter})` }}
       >
-        <div className="absolute inset-0 bg-[hsl(340,65%,47%)]/80"></div>
+        <div className="absolute inset-0 bg-[#CC99CC]/80"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-2xl mx-auto text-center">
-            <p className="text-[hsl(150,45%,60%)] font-medium mb-2">Quer se manter a par das novidades?</p>
+            <p className="text-[#99CC99] font-medium mb-2">Quer se manter a par das novidades?</p>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">
               Subscreva a Nossa Newsletter
             </h2>
@@ -396,11 +396,11 @@ const HomePage = () => {
               <input 
                 type="email" 
                 placeholder="Introduza o seu e-mail"
-                className="flex-1 px-4 py-3 rounded-lg border-0 focus:ring-2 focus:ring-[hsl(150,45%,35%)] outline-none"
+                className="flex-1 px-4 py-3 rounded-lg border-0 focus:ring-2 focus:ring-[#99CC99] outline-none"
               />
               <Button 
                 type="submit"
-                className="bg-[hsl(150,45%,35%)] hover:bg-[hsl(150,45%,30%)] text-white font-semibold px-8"
+                className="bg-[#99CC99] hover:bg-[#88BB88] text-[hsl(25,40%,15%)] font-semibold px-8"
               >
                 Subscrever
               </Button>
