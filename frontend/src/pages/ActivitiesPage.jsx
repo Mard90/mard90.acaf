@@ -51,7 +51,7 @@ const ActivitiesPage = () => {
                       )}
                     </p>
                   </div>
-                  <div className="mt-4 flex items-center text-[hsl(348,70%,30%)] font-medium">
+                  <div className="mt-4 flex items-center text-[hsl(340,65%,47%)] font-medium">
                     Saber Mais
                     <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
                   </div>
