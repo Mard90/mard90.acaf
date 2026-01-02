@@ -135,7 +135,7 @@ const HomePage = () => {
                     "{activity.shortDescription}"
                   </p>
                   {activity.author && (
-                    <p className="text-xs text-[hsl(340,65%,47%)] font-medium">
+                    <p className="text-xs text-[#CC99CC] font-medium">
                       — {activity.author}
                     </p>
                   )}
