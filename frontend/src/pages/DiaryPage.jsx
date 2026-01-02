@@ -77,7 +77,7 @@ const DiaryPage = () => {
                     alt={post.title}
                     className="blog-card-image"
                   />
-                  <span className="absolute top-4 left-4 px-3 py-1 bg-[hsl(348,70%,30%)] text-white text-xs rounded-full">
+                  <span className="absolute top-4 left-4 px-3 py-1 bg-[hsl(340,65%,47%)] text-white text-xs rounded-full">
                     {post.category}
                   </span>
                 </div>
