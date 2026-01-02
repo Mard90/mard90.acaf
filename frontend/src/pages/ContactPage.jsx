@@ -194,7 +194,7 @@ const ContactPage = () => {
 
                 <Button 
                   type="submit"
-                  className="w-full bg-[hsl(348,70%,30%)] hover:bg-[hsl(348,70%,35%)] text-white"
+                  className="w-full bg-[hsl(340,65%,47%)] hover:bg-[hsl(340,65%,40%)] text-white"
                 >
                   <Send className="w-4 h-4 mr-2" />
                   Enviar Mensagem
