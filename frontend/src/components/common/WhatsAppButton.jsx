@@ -12,7 +12,7 @@ const WhatsAppButton = () => {
   };
 
   return (
-    <div className="fixed bottom-6 right-6 z-50">
+    <div className="fixed bottom-24 right-6 z-50">
       {/* Numbers popup */}
       {isOpen && (
         <div className="absolute bottom-16 right-0 bg-white rounded-lg shadow-xl p-4 mb-2 min-w-[200px] animate-fade-in">
