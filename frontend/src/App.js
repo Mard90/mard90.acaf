@@ -14,6 +14,7 @@ import EventsPage from './pages/EventsPage';
 import DiaryPage from './pages/DiaryPage';
 import BlogPostPage from './pages/BlogPostPage';
 import ContactPage from './pages/ContactPage';
+import BoardPage from './pages/BoardPage';
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
             <Route path="/diario" element={<DiaryPage />} />
             <Route path="/diario/:id" element={<BlogPostPage />} />
             <Route path="/contacto" element={<ContactPage />} />
+            <Route path="/corpos-sociais" element={<BoardPage />} />
           </Routes>
         </main>
         <Footer />
