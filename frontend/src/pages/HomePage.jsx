@@ -82,7 +82,7 @@ const HomePage = () => {
               </p>
               <Button 
                 asChild
-                className="bg-[hsl(340,65%,47%)] hover:bg-[hsl(340,65%,40%)] text-white"
+                className="bg-[#CC99CC] hover:bg-[#BB88BB] text-[hsl(25,40%,15%)]"
               >
                 <Link to="/corpos-sociais">
                   Conhecer a Equipa
@@ -92,11 +92,11 @@ const HomePage = () => {
             </div>
             <div className="relative">
               <img 
-                src="https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/01/grupo_etnografico.jpg"
+                src={heroImages.sobreNos}
                 alt="ACAF"
                 className="rounded-2xl shadow-xl"
               />
-              <div className="absolute -bottom-6 -left-6 bg-[hsl(340,65%,47%)] text-white p-6 rounded-xl shadow-lg">
+              <div className="absolute -bottom-6 -left-6 bg-[#CC99CC] text-[hsl(25,40%,15%)] p-6 rounded-xl shadow-lg">
                 <p className="text-4xl font-bold">{new Date().getFullYear() - siteConfig.foundedYear}+</p>
                 <p className="text-sm">Anos de História</p>
               </div>
