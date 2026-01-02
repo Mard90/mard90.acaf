@@ -134,7 +134,7 @@ const Header = () => {
                                 key={activity.id}
                                 to={`/atividades/${activity.slug}`}
                                 onClick={() => setIsOpen(false)}
-                                className="py-2 text-sm text-muted-foreground hover:text-[hsl(340,65%,47%)]"
+                                className="py-2 text-sm text-muted-foreground hover:text-[#CC99CC]"
                               >
                                 {activity.name}
                               </Link>
