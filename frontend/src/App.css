@@ -135,7 +135,7 @@
 
 /* Footer */
 .footer-link:hover {
-  color: hsl(150, 45%, 50%);
+  color: #99CC99;
 }
 
 /* Board Member Large Card */
@@ -165,7 +165,7 @@
 }
 
 .board-member-large .member-role {
-  color: hsl(340, 65%, 47%);
+  color: #CC99CC;
   font-weight: 600;
   font-size: 0.875rem;
   margin-bottom: 4px;
