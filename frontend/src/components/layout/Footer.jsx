@@ -50,7 +50,7 @@ const Footer = () => {
                 <li key={activity.id}>
                   <Link 
                     to={`/atividades/${activity.slug}`}
-                    className="text-gray-300 hover:text-[hsl(150,45%,50%)] text-sm footer-link"
+                    className="text-gray-300 hover:text-[#99CC99] text-sm footer-link"
                   >
                     {activity.name}
                   </Link>
