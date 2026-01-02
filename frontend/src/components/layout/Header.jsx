@@ -88,7 +88,7 @@ const Header = () => {
                     ) : (
                       <Link
                         to={item.path}
-                        className={`nav-link px-4 py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(340,65%,47%)] inline-flex items-center ${isActive(item.path) ? 'text-[hsl(340,65%,47%)] font-semibold' : ''}`}
+                        className={`nav-link px-4 py-2 text-[hsl(25,40%,25%)] hover:text-[#CC99CC] inline-flex items-center ${isActive(item.path) ? 'text-[#CC99CC] font-semibold' : ''}`}
                       >
                         {item.name}
                       </Link>
