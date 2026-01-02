@@ -148,7 +148,7 @@ const Header = () => {
                       key={item.name}
                       to={item.path}
                       onClick={() => setIsOpen(false)}
-                      className={`py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(340,65%,47%)] ${isActive(item.path) ? 'text-[hsl(340,65%,47%)] font-semibold' : ''}`}
+                      className={`py-2 text-[hsl(25,40%,25%)] hover:text-[#CC99CC] ${isActive(item.path) ? 'text-[#CC99CC] font-semibold' : ''}`}
                     >
                       {item.name}
                     </Link>
