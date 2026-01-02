@@ -2,7 +2,7 @@
 
 .hero-section {
   position: relative;
-  min-height: 70vh;
+  min-height: 85vh;
   display: flex;
   align-items: center;
   background-size: cover;
@@ -16,9 +16,9 @@
   inset: 0;
   background: linear-gradient(
     135deg,
-    rgba(204, 153, 204, 0.7) 0%,
-    rgba(204, 153, 204, 0.5) 40%,
-    rgba(153, 204, 153, 0.6) 100%
+    rgba(204, 153, 204, 0.6) 0%,
+    rgba(204, 153, 204, 0.4) 40%,
+    rgba(153, 204, 153, 0.5) 100%
   );
 }
 
