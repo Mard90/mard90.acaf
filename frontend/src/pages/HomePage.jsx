@@ -151,12 +151,12 @@ const HomePage = () => {
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-4">
             <div>
-              <h4 className="text-[hsl(150,45%,35%)] font-medium mb-2">Próximos</h4>
+              <h4 className="text-[#99CC99] font-medium mb-2">Próximos</h4>
               <h2 className="text-3xl md:text-4xl font-bold text-[hsl(25,40%,15%)] section-title">
                 Eventos
               </h2>
             </div>
-            <Button asChild variant="outline" className="border-[hsl(340,65%,47%)] text-[hsl(340,65%,47%)]">
+            <Button asChild variant="outline" className="border-[#CC99CC] text-[#CC99CC]">
               <Link to="/eventos">
                 Ver Todos
                 <ArrowRight className="ml-2 w-4 h-4" />
