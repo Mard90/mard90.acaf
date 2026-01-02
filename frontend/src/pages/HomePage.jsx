@@ -220,7 +220,7 @@ const HomePage = () => {
               </h2>
               <p className="text-muted-foreground mt-4">Mandato 2025 - 2029</p>
             </div>
-            <Button asChild variant="outline" className="border-[hsl(340,65%,47%)] text-[hsl(340,65%,47%)]">
+            <Button asChild variant="outline" className="border-[#CC99CC] text-[#CC99CC]">
               <Link to="/corpos-sociais">
                 Ver Histórico
                 <ArrowRight className="ml-2 w-4 h-4" />
