@@ -10,18 +10,6 @@
   background-attachment: fixed;
 }
 
-.hero-section::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    135deg,
-    rgba(204, 153, 204, 0.6) 0%,
-    rgba(204, 153, 204, 0.4) 40%,
-    rgba(153, 204, 153, 0.5) 100%
-  );
-}
-
 .section-title {
   position: relative;
   display: inline-block;
