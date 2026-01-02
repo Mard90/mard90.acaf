@@ -51,8 +51,8 @@ const DiaryPage = () => {
                 onClick={() => setSelectedCategory(category)}
                 className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
                   selectedCategory === category
-                    ? 'bg-[hsl(348,70%,30%)] text-white'
-                    : 'bg-[hsl(40,30%,96%)] text-[hsl(25,40%,25%)] hover:bg-[hsl(348,70%,90%)]'
+                    ? 'bg-[hsl(340,65%,47%)] text-white'
+                    : 'bg-[hsl(40,30%,96%)] text-[hsl(25,40%,25%)] hover:bg-[hsl(340,65%,90%)]'
                 }`}
               >
                 {category}
