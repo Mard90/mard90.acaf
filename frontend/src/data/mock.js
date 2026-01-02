@@ -17,7 +17,8 @@ export const siteConfig = {
 };
 
 export const heroImages = {
-  main: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/01/banner_sobrenosv1.jpg",
+  main: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/01/banner_sitev2.jpg",
+  sobreNos: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/01/banner_sobrenosv1.jpg",
   newsletter: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/01/banner_latestnews.jpg"
 };
 
