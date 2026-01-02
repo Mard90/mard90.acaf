@@ -28,6 +28,7 @@ const Header = () => {
     { name: 'Atividades', path: '/atividades', hasDropdown: true },
     { name: 'Diário', path: '/diario' },
     { name: 'Eventos', path: '/eventos' },
+    { name: 'Corpos Sociais', path: '/corpos-sociais' },
     { name: 'Contacto', path: '/contacto' },
   ];
 
@@ -42,11 +43,11 @@ const Header = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-full bg-[hsl(348,70%,30%)] flex items-center justify-center">
+            <div className="w-12 h-12 rounded-full bg-[hsl(340,65%,47%)] flex items-center justify-center">
               <span className="text-white font-bold text-lg">AF</span>
             </div>
             <div className="hidden sm:block">
-              <p className="font-semibold text-[hsl(348,70%,30%)] text-sm leading-tight">Associação Cultural</p>
+              <p className="font-semibold text-[hsl(340,65%,47%)] text-sm leading-tight">Associação Cultural</p>
               <p className="font-bold text-[hsl(25,40%,25%)] text-lg leading-tight">Amendoeiras em Flor</p>
             </div>
           </Link>
@@ -60,7 +61,7 @@ const Header = () => {
                     {item.hasDropdown ? (
                       <>
                         <NavigationMenuTrigger 
-                          className={`nav-link px-4 py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(348,70%,30%)] ${isActive(item.path) ? 'text-[hsl(348,70%,30%)] font-semibold' : ''}`}
+                          className={`nav-link px-4 py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(340,65%,47%)] ${isActive(item.path) ? 'text-[hsl(340,65%,47%)] font-semibold' : ''}`}
                         >
                           {item.name}
                         </NavigationMenuTrigger>
@@ -71,7 +72,7 @@ const Header = () => {
                                 <NavigationMenuLink asChild>
                                   <Link
                                     to={`/atividades/${activity.slug}`}
-                                    className="block select-none rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-[hsl(40,30%,96%)] hover:text-[hsl(348,70%,30%)] focus:bg-accent focus:text-accent-foreground"
+                                    className="block select-none rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-[hsl(40,30%,96%)] hover:text-[hsl(340,65%,47%)] focus:bg-accent focus:text-accent-foreground"
                                   >
                                     <div className="text-sm font-medium leading-none mb-1">{activity.name}</div>
                                     <p className="line-clamp-2 text-xs leading-snug text-muted-foreground">
@@ -87,7 +88,7 @@ const Header = () => {
                     ) : (
                       <Link
                         to={item.path}
-                        className={`nav-link px-4 py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(348,70%,30%)] inline-flex items-center ${isActive(item.path) ? 'text-[hsl(348,70%,30%)] font-semibold' : ''}`}
+                        className={`nav-link px-4 py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(340,65%,47%)] inline-flex items-center ${isActive(item.path) ? 'text-[hsl(340,65%,47%)] font-semibold' : ''}`}
                       >
                         {item.name}
                       </Link>
@@ -102,7 +103,7 @@ const Header = () => {
           <div className="hidden lg:block">
             <Button 
               asChild
-              className="bg-[hsl(348,70%,30%)] hover:bg-[hsl(348,70%,35%)] text-white"
+              className="bg-[hsl(340,65%,47%)] hover:bg-[hsl(340,65%,40%)] text-white"
             >
               <a href="https://docs.google.com/forms/d/e/1FAIpQLScOfVUrI955CTtpzn3fK52ZVy3HEWtHzuvR9XiOPbJVfsO9WQ/viewform" target="_blank" rel="noopener noreferrer">
                 Torne-se Sócio
@@ -123,7 +124,7 @@ const Header = () => {
                   item.hasDropdown ? (
                     <Accordion type="single" collapsible key={item.name}>
                       <AccordionItem value={item.name} className="border-none">
-                        <AccordionTrigger className="py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(348,70%,30%)] hover:no-underline">
+                        <AccordionTrigger className="py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(340,65%,47%)] hover:no-underline">
                           {item.name}
                         </AccordionTrigger>
                         <AccordionContent>
@@ -133,7 +134,7 @@ const Header = () => {
                                 key={activity.id}
                                 to={`/atividades/${activity.slug}`}
                                 onClick={() => setIsOpen(false)}
-                                className="py-2 text-sm text-muted-foreground hover:text-[hsl(348,70%,30%)]"
+                                className="py-2 text-sm text-muted-foreground hover:text-[hsl(340,65%,47%)]"
                               >
                                 {activity.name}
                               </Link>
@@ -147,7 +148,7 @@ const Header = () => {
                       key={item.name}
                       to={item.path}
                       onClick={() => setIsOpen(false)}
-                      className={`py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(348,70%,30%)] ${isActive(item.path) ? 'text-[hsl(348,70%,30%)] font-semibold' : ''}`}
+                      className={`py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(340,65%,47%)] ${isActive(item.path) ? 'text-[hsl(340,65%,47%)] font-semibold' : ''}`}
                     >
                       {item.name}
                     </Link>
@@ -155,7 +156,7 @@ const Header = () => {
                 ))}
                 <Button 
                   asChild
-                  className="mt-4 bg-[hsl(348,70%,30%)] hover:bg-[hsl(348,70%,35%)] text-white"
+                  className="mt-4 bg-[hsl(340,65%,47%)] hover:bg-[hsl(340,65%,40%)] text-white"
                 >
                   <a href="https://docs.google.com/forms/d/e/1FAIpQLScOfVUrI955CTtpzn3fK52ZVy3HEWtHzuvR9XiOPbJVfsO9WQ/viewform" target="_blank" rel="noopener noreferrer">
                     Torne-se Sócio
