@@ -280,7 +280,7 @@ const HomePage = () => {
 
           {/* Assembleia Geral */}
           <div>
-            <h3 className="text-xl font-semibold text-center text-[hsl(340,65%,47%)] mb-8">
+            <h3 className="text-xl font-semibold text-center text-[#CC99CC] mb-8">
               {boardMembers.assembleia.title}
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
