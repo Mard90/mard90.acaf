@@ -175,29 +175,95 @@ export const blogPosts = [
 
 export const boardMembers = {
   assembleia: {
-    title: "Assembleia Geral 2025 - 2029",
+    title: "Assembleia Geral",
     members: [
-      { role: "Presidente", name: "Maria Idalina Gonçalves Rodrigues dos Santos Pereira", image: "https://img.freepik.com/fotos-gratis/retrato-de-homem-branco-isolado_53876-40306.jpg" },
-      { role: "Secretário", name: "Corália Maria Nunes Ribeiro Serafim", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/487221205_10224409091889617_2647309667309049096_n.jpg" },
-      { role: "Vogal", name: "Joaquim Emanuel Cerejo Seabra", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/Imagem-WhatsApp-2025-04-12-as-19.44.38_b06ec94f.jpg" }
+      { 
+        id: "ag1",
+        role: "Presidente", 
+        name: "Maria Idalina Gonçalves Rodrigues dos Santos Pereira", 
+        image: "https://img.freepik.com/fotos-gratis/retrato-de-homem-branco-isolado_53876-40306.jpg",
+        bio: "Presidente da Assembleia Geral desde 2025. Dedicada à preservação das tradições culturais da nossa região, tem sido uma figura central na organização e coordenação das assembleias da associação."
+      },
+      { 
+        id: "ag2",
+        role: "Secretário", 
+        name: "Corália Maria Nunes Ribeiro Serafim", 
+        image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/487221205_10224409091889617_2647309667309049096_n.jpg",
+        bio: "Secretária da Assembleia Geral, responsável pela documentação e atas das reuniões. Membro ativo da associação desde a sua fundação."
+      },
+      { 
+        id: "ag3",
+        role: "Vogal", 
+        name: "Joaquim Emanuel Cerejo Seabra", 
+        image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/Imagem-WhatsApp-2025-04-12-as-19.44.38_b06ec94f.jpg",
+        bio: "Vogal da Assembleia Geral, contribui ativamente para as decisões e orientações estratégicas da associação."
+      }
     ]
   },
   fiscal: {
-    title: "Conselho Fiscal 2025 - 2029",
+    title: "Conselho Fiscal",
     members: [
-      { role: "Presidente", name: "Maria de Fátima da Conceição Lourenço Cristina", image: "https://img.freepik.com/fotos-gratis/retrato-de-homem-branco-isolado_53876-40306.jpg" },
-      { role: "Secretário", name: "Rita Maria Fernandes Germano de Jesus", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/489928103_10224409085089447_1353831305886073719_n.jpg" },
-      { role: "Relator", name: "Maria Raquel de Sousa Noias da Conceição", image: null }
+      { 
+        id: "cf1",
+        role: "Presidente", 
+        name: "Maria de Fátima da Conceição Lourenço Cristina", 
+        image: "https://img.freepik.com/fotos-gratis/retrato-de-homem-branco-isolado_53876-40306.jpg",
+        bio: "Presidente do Conselho Fiscal, responsável pela supervisão financeira e transparência das contas da associação."
+      },
+      { 
+        id: "cf2",
+        role: "Secretário", 
+        name: "Rita Maria Fernandes Germano de Jesus", 
+        image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/489928103_10224409085089447_1353831305886073719_n.jpg",
+        bio: "Secretária do Conselho Fiscal, auxilia na verificação e documentação das atividades financeiras."
+      },
+      { 
+        id: "cf3",
+        role: "Relator", 
+        name: "Maria Raquel de Sousa Noias da Conceição", 
+        image: null,
+        bio: "Relatora do Conselho Fiscal, elabora os pareceres sobre as contas e relatórios de atividades."
+      }
     ]
   },
   direcao: {
-    title: "Direção ACAF 2025 - 2029",
+    title: "Direção",
     members: [
-      { role: "Presidente", name: "Humberto", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/490299212_10224409088609535_3395465171619355036_n.jpg" },
-      { role: "Vice-Presidente", name: "Zelinda", image: "https://acaf.qwerty-cw.pt/wp/wp-content/themes/education-academy-coach-pro_0.0.2/assets/images/teacher/teacher2.png" },
-      { role: "Tesoureiro", name: "Nuno", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/Imagem-WhatsApp-2025-04-12-as-19.24.55_08820420.jpg" },
-      { role: "Secretário", name: "Madalena", image: "https://acaf.qwerty-cw.pt/wp/wp-content/themes/education-academy-coach-pro_0.0.2/assets/images/teacher/teacher4.png" },
-      { role: "Vogal", name: "Cristina", image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/488755974_10224409091489607_5131844936265849787_n.jpg" }
+      { 
+        id: "dir1",
+        role: "Presidente", 
+        name: "Humberto", 
+        image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/490299212_10224409088609535_3395465171619355036_n.jpg",
+        bio: "Presidente da Direção da ACAF, lidera a equipa executiva e representa a associação em eventos e parcerias institucionais. Empenhado na promoção da cultura tradicional."
+      },
+      { 
+        id: "dir2",
+        role: "Vice-Presidente", 
+        name: "Zelinda", 
+        image: "https://acaf.qwerty-cw.pt/wp/wp-content/themes/education-academy-coach-pro_0.0.2/assets/images/teacher/teacher2.png",
+        bio: "Vice-Presidente da Direção, colabora diretamente com o Presidente na gestão das atividades e substituindo-o quando necessário."
+      },
+      { 
+        id: "dir3",
+        role: "Tesoureiro", 
+        name: "Nuno", 
+        image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/Imagem-WhatsApp-2025-04-12-as-19.24.55_08820420.jpg",
+        bio: "Tesoureiro da ACAF, responsável pela gestão financeira, orçamentos e pagamentos da associação."
+      },
+      { 
+        id: "dir4",
+        role: "Secretário", 
+        name: "Madalena", 
+        image: "https://acaf.qwerty-cw.pt/wp/wp-content/themes/education-academy-coach-pro_0.0.2/assets/images/teacher/teacher4.png",
+        bio: "Secretária da Direção, gere a correspondência, documentação e comunicação interna e externa."
+      },
+      { 
+        id: "dir5",
+        role: "Vogal", 
+        name: "Cristina", 
+        image: "https://acaf.qwerty-cw.pt/wp/wp-content/uploads/2025/04/488755974_10224409091489607_5131844936265849787_n.jpg",
+        bio: "Vogal da Direção, participa nas reuniões e contribui para a tomada de decisões estratégicas da associação."
+      }
     ]
   }
 };
