@@ -11,11 +11,11 @@ const Footer = () => {
           {/* About */}
           <div>
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-12 rounded-full bg-[hsl(340,65%,47%)] flex items-center justify-center">
-                <span className="text-white font-bold text-lg">AF</span>
+              <div className="w-12 h-12 rounded-full bg-[#CC99CC] flex items-center justify-center">
+                <span className="text-[hsl(25,40%,15%)] font-bold text-lg">AF</span>
               </div>
               <div>
-                <p className="font-semibold text-[hsl(150,45%,50%)] text-sm leading-tight">Associação Cultural</p>
+                <p className="font-semibold text-[#99CC99] text-sm leading-tight">Associação Cultural</p>
                 <p className="font-bold text-white text-lg leading-tight">Amendoeiras em Flor</p>
               </div>
             </div>
@@ -27,7 +27,7 @@ const Footer = () => {
                 href={siteConfig.socialLinks.facebook} 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[hsl(340,65%,47%)] transition-colors"
+                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#CC99CC] transition-colors"
               >
                 <Facebook className="w-5 h-5" />
               </a>
@@ -35,7 +35,7 @@ const Footer = () => {
                 href={siteConfig.socialLinks.instagram} 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[hsl(340,65%,47%)] transition-colors"
+                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#CC99CC] transition-colors"
               >
                 <Instagram className="w-5 h-5" />
               </a>
