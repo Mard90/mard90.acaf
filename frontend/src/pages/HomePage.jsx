@@ -359,7 +359,7 @@ const HomePage = () => {
                       <Calendar className="w-4 h-4" />
                       {new Date(post.date).toLocaleDateString('pt-PT')}
                     </span>
-                    <span className="text-[hsl(340,65%,47%)]">{post.category}</span>
+                    <span className="text-[#CC99CC]">{post.category}</span>
                   </div>
                   <h3 className="text-lg font-semibold text-[hsl(25,40%,15%)] mb-2">
                     {post.title}
