@@ -44,7 +44,7 @@ const Footer = () => {
 
           {/* Atividades */}
           <div>
-            <h3 className="text-lg font-semibold mb-6 text-[hsl(150,45%,50%)]">Atividades</h3>
+            <h3 className="text-lg font-semibold mb-6 text-[#99CC99]">Atividades</h3>
             <ul className="space-y-3">
               {activities.slice(0, 6).map((activity) => (
                 <li key={activity.id}>
