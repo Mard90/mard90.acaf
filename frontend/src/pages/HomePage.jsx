@@ -417,7 +417,7 @@ const HomePage = () => {
               <h2 className="text-2xl md:text-3xl font-bold text-[hsl(25,40%,15%)] mb-2">
                 Quer participar?
               </h2>
-              <h3 className="text-xl text-[hsl(340,65%,47%)] font-semibold mb-2">
+              <h3 className="text-xl text-[#CC99CC] font-semibold mb-2">
                 Registe-se como Sócio
               </h3>
               <p className="text-muted-foreground">
@@ -427,7 +427,7 @@ const HomePage = () => {
             <Button 
               asChild
               size="lg"
-              className="bg-[hsl(340,65%,47%)] hover:bg-[hsl(340,65%,40%)] text-white font-semibold px-8"
+              className="bg-[#CC99CC] hover:bg-[#BB88BB] text-[hsl(25,40%,15%)] font-semibold px-8"
             >
               <a href="https://docs.google.com/forms/d/e/1FAIpQLScOfVUrI955CTtpzn3fK52ZVy3HEWtHzuvR9XiOPbJVfsO9WQ/viewform" target="_blank" rel="noopener noreferrer">
                 Inscreva-se Aqui
