@@ -27,7 +27,7 @@ const HomePage = () => {
       >
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-2xl">
-            <h4 className="text-[hsl(150,45%,60%)] font-medium mb-2 animate-fade-in">
+            <h4 className="text-[#99CC99] font-medium mb-2 animate-fade-in">
               Bem-vindo à
             </h4>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 animate-fade-in stagger-1">
@@ -40,7 +40,7 @@ const HomePage = () => {
               <Button 
                 asChild
                 size="lg"
-                className="bg-[hsl(150,45%,35%)] hover:bg-[hsl(150,45%,30%)] text-white font-semibold"
+                className="bg-[#99CC99] hover:bg-[#88BB88] text-[hsl(25,40%,15%)] font-semibold"
               >
                 <Link to="/atividades">
                   Descobrir Atividades
@@ -67,7 +67,7 @@ const HomePage = () => {
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h4 className="text-[hsl(340,65%,47%)] font-medium mb-2">Quem Somos</h4>
+              <h4 className="text-[#CC99CC] font-medium mb-2">Quem Somos</h4>
               <h2 className="text-3xl md:text-4xl font-bold text-[hsl(25,40%,15%)] mb-6 section-title">
                 Sobre Nós
               </h2>
