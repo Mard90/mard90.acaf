@@ -72,7 +72,7 @@ const Header = () => {
                                 <NavigationMenuLink asChild>
                                   <Link
                                     to={`/atividades/${activity.slug}`}
-                                    className="block select-none rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-[hsl(40,30%,96%)] hover:text-[hsl(340,65%,47%)] focus:bg-accent focus:text-accent-foreground"
+                                    className="block select-none rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-[hsl(40,30%,96%)] hover:text-[#CC99CC] focus:bg-accent focus:text-accent-foreground"
                                   >
                                     <div className="text-sm font-medium leading-none mb-1">{activity.name}</div>
                                     <p className="line-clamp-2 text-xs leading-snug text-muted-foreground">
