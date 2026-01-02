@@ -32,7 +32,7 @@ const ContactPage = () => {
   return (
     <div className="min-h-screen bg-[hsl(40,30%,98%)]">
       {/* Hero */}
-      <section className="py-16 bg-[hsl(348,70%,30%)]">
+      <section className="py-16 bg-gradient-to-r from-[hsl(340,65%,47%)] to-[hsl(150,45%,35%)]">
         <div className="container mx-auto px-4">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
             Contacto
