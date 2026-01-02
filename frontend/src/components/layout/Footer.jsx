@@ -103,10 +103,10 @@ const Footer = () => {
 
           {/* Contacto */}
           <div>
-            <h3 className="text-lg font-semibold mb-6 text-[hsl(150,45%,50%)]">Contacto</h3>
+            <h3 className="text-lg font-semibold mb-6 text-[#99CC99]">Contacto</h3>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-[hsl(150,45%,50%)] shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#99CC99] shrink-0 mt-0.5" />
                 <span className="text-gray-300 text-sm">{siteConfig.address}</span>
               </li>
               <li className="flex items-center gap-3">
