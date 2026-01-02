@@ -369,7 +369,7 @@ const HomePage = () => {
                   </p>
                   <Link 
                     to={`/diario/${post.id}`}
-                    className="text-[hsl(340,65%,47%)] font-medium hover:underline text-sm"
+                    className="text-[#CC99CC] font-medium hover:underline text-sm"
                   >
                     Ler Mais
                   </Link>
