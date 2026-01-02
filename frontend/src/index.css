@@ -17,14 +17,15 @@ code {
 
 @layer base {
   :root {
-    /* ACAF Color Palette - Warm Traditional Colors */
-    --acaf-burgundy: 348 70% 30%;
-    --acaf-burgundy-light: 348 60% 45%;
-    --acaf-gold: 38 70% 50%;
-    --acaf-gold-light: 38 80% 70%;
+    /* ACAF Color Palette - Rosa e Verde */
+    --acaf-pink: 340 65% 47%;
+    --acaf-pink-light: 340 55% 60%;
+    --acaf-pink-dark: 340 70% 35%;
+    --acaf-green: 150 45% 35%;
+    --acaf-green-light: 150 40% 50%;
+    --acaf-green-dark: 150 50% 25%;
     --acaf-cream: 40 30% 96%;
     --acaf-brown: 25 40% 25%;
-    --acaf-terracotta: 15 60% 50%;
     
     --background: 40 30% 98%;
     --foreground: 25 40% 15%;
@@ -32,19 +33,19 @@ code {
     --card-foreground: 25 40% 15%;
     --popover: 0 0% 100%;
     --popover-foreground: 25 40% 15%;
-    --primary: 348 70% 30%;
+    --primary: 340 65% 47%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 38 70% 50%;
-    --secondary-foreground: 25 40% 15%;
+    --secondary: 150 45% 35%;
+    --secondary-foreground: 0 0% 100%;
     --muted: 40 20% 92%;
     --muted-foreground: 25 20% 45%;
-    --accent: 38 60% 60%;
-    --accent-foreground: 25 40% 15%;
+    --accent: 150 40% 50%;
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 25 20% 85%;
     --input: 25 20% 85%;
-    --ring: 348 70% 30%;
+    --ring: 340 65% 47%;
     --radius: 0.5rem;
   }
 }
