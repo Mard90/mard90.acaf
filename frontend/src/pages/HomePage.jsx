@@ -198,7 +198,7 @@ const HomePage = () => {
                     </p>
                     <Link 
                       to={`/eventos/${event.id}`}
-                      className="text-[hsl(340,65%,47%)] font-medium hover:underline"
+                      className="text-[#CC99CC] font-medium hover:underline"
                     >
                       Saber Mais
                     </Link>
