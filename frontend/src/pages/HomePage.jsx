@@ -255,7 +255,7 @@ const HomePage = () => {
 
           {/* Conselho Fiscal */}
           <div className="mb-12">
-            <h3 className="text-xl font-semibold text-center text-[hsl(150,45%,35%)] mb-8">
+            <h3 className="text-xl font-semibold text-center text-[#99CC99] mb-8">
               {boardMembers.fiscal.title}
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
