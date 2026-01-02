@@ -43,11 +43,11 @@ const Header = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-full bg-[hsl(340,65%,47%)] flex items-center justify-center">
-              <span className="text-white font-bold text-lg">AF</span>
+            <div className="w-12 h-12 rounded-full bg-[#CC99CC] flex items-center justify-center">
+              <span className="text-[hsl(25,40%,15%)] font-bold text-lg">AF</span>
             </div>
             <div className="hidden sm:block">
-              <p className="font-semibold text-[hsl(340,65%,47%)] text-sm leading-tight">Associação Cultural</p>
+              <p className="font-semibold text-[#CC99CC] text-sm leading-tight">Associação Cultural</p>
               <p className="font-bold text-[hsl(25,40%,25%)] text-lg leading-tight">Amendoeiras em Flor</p>
             </div>
           </Link>
