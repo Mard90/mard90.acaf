@@ -100,7 +100,7 @@ const DiaryPage = () => {
                   <div className="flex items-center justify-between">
                     <Link 
                       to={`/diario/${post.id}`}
-                      className="text-[hsl(348,70%,30%)] font-medium hover:underline text-sm flex items-center"
+                      className="text-[hsl(340,65%,47%)] font-medium hover:underline text-sm flex items-center"
                     >
                       Ler Mais
                       <ArrowRight className="ml-1 w-4 h-4" />
