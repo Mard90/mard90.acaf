@@ -230,7 +230,7 @@ const HomePage = () => {
           
           {/* Direção */}
           <div className="mb-12">
-            <h3 className="text-xl font-semibold text-center text-[hsl(340,65%,47%)] mb-8">
+            <h3 className="text-xl font-semibold text-center text-[#CC99CC] mb-8">
               {boardMembers.direcao.title}
             </h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
