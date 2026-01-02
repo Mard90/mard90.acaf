@@ -103,7 +103,7 @@ const Header = () => {
           <div className="hidden lg:block">
             <Button 
               asChild
-              className="bg-[hsl(340,65%,47%)] hover:bg-[hsl(340,65%,40%)] text-white"
+              className="bg-[#CC99CC] hover:bg-[#BB88BB] text-[hsl(25,40%,15%)]"
             >
               <a href="https://docs.google.com/forms/d/e/1FAIpQLScOfVUrI955CTtpzn3fK52ZVy3HEWtHzuvR9XiOPbJVfsO9WQ/viewform" target="_blank" rel="noopener noreferrer">
                 Torne-se Sócio
