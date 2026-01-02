@@ -124,7 +124,7 @@ const Header = () => {
                   item.hasDropdown ? (
                     <Accordion type="single" collapsible key={item.name}>
                       <AccordionItem value={item.name} className="border-none">
-                        <AccordionTrigger className="py-2 text-[hsl(25,40%,25%)] hover:text-[hsl(340,65%,47%)] hover:no-underline">
+                        <AccordionTrigger className="py-2 text-[hsl(25,40%,25%)] hover:text-[#CC99CC] hover:no-underline">
                           {item.name}
                         </AccordionTrigger>
                         <AccordionContent>
