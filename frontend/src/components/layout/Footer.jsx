@@ -110,7 +110,7 @@ const Footer = () => {
                 <span className="text-gray-300 text-sm">{siteConfig.address}</span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-[hsl(150,45%,50%)] shrink-0" />
+                <Phone className="w-5 h-5 text-[#99CC99] shrink-0" />
                 <div className="flex flex-col">
                   {siteConfig.whatsappNumbers.map((number, index) => (
                     <a 
