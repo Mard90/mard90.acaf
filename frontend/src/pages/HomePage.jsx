@@ -319,7 +319,7 @@ const HomePage = () => {
                   alt={selectedMember.name}
                   className="w-full h-64 object-cover rounded-lg mb-4"
                 />
-                <p className="text-[hsl(340,65%,47%)] font-semibold mb-3">{selectedMember.role}</p>
+                <p className="text-[#CC99CC] font-semibold mb-3">{selectedMember.role}</p>
                 <p className="text-muted-foreground leading-relaxed">
                   {selectedMember.bio || "Membro dedicado da ACAF, contribui ativamente para a preservação e divulgação da cultura tradicional da nossa região."}
                 </p>
