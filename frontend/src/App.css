@@ -135,7 +135,46 @@
 
 /* Footer */
 .footer-link:hover {
-  color: hsl(38, 70%, 50%);
+  color: hsl(150, 45%, 50%);
+}
+
+/* Board Member Large Card */
+.board-member-large {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.board-member-large:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.board-member-large img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.board-member-large .member-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.board-member-large .member-role {
+  color: hsl(340, 65%, 47%);
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: 4px;
+}
+
+.board-member-large .member-name {
+  color: hsl(25, 40%, 15%);
+  font-weight: 700;
+  font-size: 1.125rem;
 }
 
 /* Museum Item Modal */
