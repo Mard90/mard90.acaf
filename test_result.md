@@ -101,3 +101,158 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Test the ACAF website backend API endpoints to verify functionality and data integrity"
+
+backend:
+  - task: "Root API endpoint"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/ endpoint working correctly, returns welcome message 'ACAF API v1.0.0'"
+
+  - task: "Activities list endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/activities endpoint working correctly, returns 8 activities with proper data structure"
+
+  - task: "Specific activity endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/activities/grupo-etnografico endpoint working correctly, returns specific activity data"
+
+  - task: "Events endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/events endpoint working correctly, returns 3 events with proper data structure"
+
+  - task: "Blog posts endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/blog endpoint working correctly, returns 3 blog posts with proper data structure"
+
+  - task: "Board members endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/board endpoint working correctly, returns board structure with Direção, Conselho Fiscal, and Assembleia Geral sections"
+
+  - task: "Mandates endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/mandates endpoint working correctly, returns 1 mandate with complete board member data"
+
+  - task: "Site configuration endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/config endpoint working correctly, returns all required site configuration keys (name, fullName, description, address, email)"
+
+  - task: "Museum items endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/museum endpoint working correctly, returns 3 museum items with proper data structure"
+
+  - task: "Marchas endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "GET /api/marchas endpoint working correctly, returns 2 marchas by year with proper data structure"
+
+  - task: "Contact form endpoint"
+    implemented: true
+    working: true
+    file: "backend/routes/public.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "POST /api/contact endpoint working correctly, successfully accepts and processes contact form submissions"
+
+frontend:
+  # Frontend testing not performed as per testing agent instructions
+
+metadata:
+  created_by: "testing_agent"
+  version: "1.0"
+  test_sequence: 1
+  run_ui: false
+
+test_plan:
+  current_focus:
+    - "All backend API endpoints tested and verified"
+  stuck_tasks: []
+  test_all: true
+  test_priority: "high_first"
+
+agent_communication:
+    - agent: "testing"
+      message: "Comprehensive backend API testing completed successfully. All 11 public endpoints tested and working correctly. Database is properly seeded with sample data. All endpoints return correct HTTP 200 status codes and proper data structures. Contact form submission tested with realistic Portuguese data. Backend is fully functional and ready for production use."
