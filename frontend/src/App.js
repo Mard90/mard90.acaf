@@ -1,6 +1,7 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { Toaster } from 'sonner';
+import { useEffect } from 'react';
 import './App.css';
 
 // Layout Components
@@ -31,6 +32,17 @@ import {
 
 // Auth Context
 import { AuthProvider } from './contexts/AuthContext';
+
+// Scroll to Top Component
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+};
 
 // Public Layout Component
 const PublicLayout = ({ children }) => (
