@@ -61,7 +61,7 @@ const Footer = () => {
 
           {/* Links Rápidos */}
           <div>
-            <h3 className="text-lg font-semibold mb-6 text-[hsl(150,45%,50%)]">Links Rápidos</h3>
+            <h3 className="text-lg font-semibold mb-6 text-[#99CC99]">Links Rápidos</h3>
             <ul className="space-y-3">
               <li>
                 <Link to="/" className="text-gray-300 hover:text-[hsl(150,45%,50%)] text-sm footer-link">
